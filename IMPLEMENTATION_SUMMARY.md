@@ -1,7 +1,7 @@
 # Blueprint Portfolio Implementation Summary
 
 ## Overview
-Complete implementation of "The Blueprint" design system with a comprehensive component library, CSS token system, and animation framework for the NOVA3D agency portfolio redesign.
+Complete implementation of "The Blueprint" design system with a comprehensive component library, CSS token system, and animation framework for the Aurelia Ridge agency portfolio redesign.
 
 ## ✅ Completed Tasks
 

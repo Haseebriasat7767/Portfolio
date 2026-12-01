@@ -347,7 +347,7 @@ Your repository is **100% ready** for:
 
 **Everything is installed and ready to go!**
 
-Your NOVA3D portfolio has:
+Your Aurelia Ridge portfolio has:
 - ✅ Complete design system with tokens
 - ✅ Production-ready component library
 - ✅ Advanced animations framework

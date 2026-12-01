@@ -15,7 +15,7 @@ export default defineConfig({
         threejs: resolve(process.cwd(), 'services/threejs-development/index.html'),
         threeD: resolve(process.cwd(), 'services/3d-website-development/index.html'),
         usa: resolve(process.cwd(), 'services/usa-3d-website-development/index.html'),
-        aurelia: resolve(process.cwd(), 'work/aurelia-ridge/index.html'),
+        tidecrest: resolve(process.cwd(), 'work/tidecrest/index.html'),
         kinetic: resolve(process.cwd(), 'work/kinetic-commerce/index.html'),
         vertex: resolve(process.cwd(), 'work/vertex-os/index.html'),
       },

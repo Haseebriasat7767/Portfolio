@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nova3d-portfolio.vercel.app/sitemap.xml
+Sitemap: https://www.aureliaridge.site/sitemap.xml
