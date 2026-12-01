@@ -10,7 +10,7 @@ type Project = {
   year: string;
   description: string;
   tags: string[];
-  visual: "aurelia" | "kinetic" | "vertex";
+  visual: "aurelia" | "kinetic" | "vertex" | "comply";
   url?: string;
   caseStudyUrl?: string;
 };
@@ -19,17 +19,28 @@ const PROJECTS: Project[] = [
   {
     number: "01",
     title: "Aurelia Ridge",
-    type: "Real estate / web platform",
-    year: "2025",
+    type: "Real estate / 3D web experience",
+    year: "2026",
     description:
-      "A calm, cinematic property experience that turns a complex development into a place people can picture themselves in.",
-    tags: ["React", "Interactive map", "CMS"],
+      "A real-time 3D property experience: a walkable coastal residence and a 20-storey oceanfront tower, generated live in the browser so buyers can explore unbuilt property before it exists.",
+    tags: ["Next.js", "Three.js", "React Three Fiber"],
     visual: "aurelia",
     url: "https://www.aureliaridge.site/",
     caseStudyUrl: "/work/aurelia-ridge/",
   },
   {
     number: "02",
+    title: "ComplyLens AI",
+    type: "SaaS / compliance software",
+    year: "2026",
+    description:
+      "SOC 2 and ISO 27001 readiness for small SaaS teams: evidence review, readiness scores, PDF reports and a reusable questionnaire library — with a live demo that needs no sign-in.",
+    tags: ["React", "TypeScript", "Supabase"],
+    visual: "comply",
+    url: "https://complense.vercel.app/",
+  },
+  {
+    number: "03",
     title: "Kinetic Commerce",
     type: "E-commerce / conversion",
     year: "2024",
@@ -40,7 +51,7 @@ const PROJECTS: Project[] = [
     caseStudyUrl: "/work/kinetic-commerce/",
   },
   {
-    number: "03",
+    number: "04",
     title: "Vertex OS",
     type: "SaaS / product design",
     year: "2024",
@@ -49,6 +60,169 @@ const PROJECTS: Project[] = [
     tags: ["TypeScript", "WebGL", "Design system"],
     visual: "vertex",
     caseStudyUrl: "/work/vertex-os/",
+  },
+];
+
+// Every other shipped project, shown as a compact archive below the
+// featured work. Descriptions come from each project's own README or
+// repository description; links go to the live site where one exists,
+// otherwise to the public GitHub repository.
+type ArchiveProject = { title: string; repo: string; description: string; language: string; url: string };
+
+const MORE_PROJECTS: ArchiveProject[] = [
+  {
+    title: "Aurelia House",
+    repo: "vbi",
+    description: "A cinematic single-page site for a fictional private waterfront residence, with an interactive 3D model of the house and a short enquiry form.",
+    language: "JavaScript",
+    url: "https://vbi-rust.vercel.app/",
+  },
+  {
+    title: "3D Car Website",
+    repo: "Car-3d-website-",
+    description: "An interactive 3D car website — a vehicle showcase built for the browser.",
+    language: "WebGL",
+    url: "https://car-3d-website.vercel.app/",
+  },
+  {
+    title: "AURELIS Watch Customizer",
+    repo: "Watch-websites",
+    description: "An ultra-premium single-page 3D luxury watch customizer, built with React Three Fiber and tuned to hold 60 FPS on mobile.",
+    language: "TypeScript",
+    url: "https://watch-websites-topaz.vercel.app/",
+  },
+  {
+    title: "Aurelia Tower",
+    repo: "Realestate",
+    description: "A single-page concept site for a fictional waterfront development — pick a floor and fly into an image-based residence tour.",
+    language: "JavaScript",
+    url: "https://realestatedecade.vercel.app/",
+  },
+  {
+    title: "VÉLORA Dubai",
+    repo: "Dubai-property-",
+    description: "A premium visual identity and asset package for an ultra-luxury Dubai real-estate brand, built for an interactive React / Three.js WebGL experience.",
+    language: "JavaScript",
+    url: "https://btdk.vercel.app/",
+  },
+  {
+    title: "Luxury Lead Machine",
+    repo: "Liveweb",
+    description: "A premium digital showroom and lead-generation machine for luxury real-estate agencies, built around turning visitors into private showing requests.",
+    language: "TypeScript",
+    url: "https://liveweb-delta.vercel.app/",
+  },
+  {
+    title: "FinAgent AI",
+    repo: "finagent-ai",
+    description: "An agentic AI financial operations workspace, starting with accounts receivable — invoices, follow-ups and collection reminders.",
+    language: "TypeScript",
+    url: "https://finagent-ai-mauve.vercel.app/",
+  },
+  {
+    title: "Haseeb AI",
+    repo: "Ai-Agent-",
+    description: "A private AI operator: one login, one workspace — an orchestrator that researches the live web, analyses files and builds websites.",
+    language: "TypeScript",
+    url: "https://github.com/Haseebriasat7767/Ai-Agent-",
+  },
+  {
+    title: "Mindeay",
+    repo: "Mindeay",
+    description: "A bunch of AI agents that run companies.",
+    language: "AI agents",
+    url: "https://github.com/Haseebriasat7767/Mindeay",
+  },
+  {
+    title: "ClipGenius AI",
+    repo: "ClipGenius-AI",
+    description: "An AI tool for video clips — an early-stage repository.",
+    language: "AI",
+    url: "https://github.com/Haseebriasat7767/ClipGenius-AI",
+  },
+  {
+    title: "LocalProof",
+    repo: "Localproof12",
+    description: "An AI review manager for local businesses — a complete SaaS with code, database schema, billing, AI and deployment config.",
+    language: "JavaScript",
+    url: "https://localproof12.vercel.app/",
+  },
+  {
+    title: "PulseTeam",
+    repo: "Pulseteam",
+    description: "Privacy-first remote team monitoring and wellness SaaS — helps remote teams spot burnout, overload and disengagement, without surveillance.",
+    language: "HTML",
+    url: "https://github.com/Haseebriasat7767/Pulseteam",
+  },
+  {
+    title: "PulseTeam",
+    repo: "Pulseteam1",
+    description: "A second repository for PulseTeam — the remote-work monitoring and wellness tool.",
+    language: "HTML",
+    url: "https://github.com/Haseebriasat7767/Pulseteam1",
+  },
+  {
+    title: "FinEdge",
+    repo: "FinEdge",
+    description: "A financial app clone.",
+    language: "TypeScript",
+    url: "https://fin-edge-eta.vercel.app/",
+  },
+  {
+    title: "finhub",
+    repo: "finhub",
+    description: "A financial app — an early-stage repository.",
+    language: "Finance",
+    url: "https://github.com/Haseebriasat7767/finhub",
+  },
+  {
+    title: "3CAT Beverage",
+    repo: "3cat",
+    description: "A dark, cinematic single-page website for 3CAT Handcrafted Beverage in Koreatown, Los Angeles.",
+    language: "TypeScript",
+    url: "https://3cat.vercel.app/",
+  },
+  {
+    title: "Car Garage Auto Service",
+    repo: "Carwebsite-",
+    description: "A complete, dependency-free multi-page website for a car repair workshop and 24/7 roadside assistance business in Al Quoz, Dubai — 125 HTML pages.",
+    language: "HTML",
+    url: "https://carwebsite-dusky-gamma.vercel.app/",
+  },
+  {
+    title: "Primecrest Garage",
+    repo: "Primecrestgarage",
+    description: "A fast, fully responsive static site for a luxury car repair and detailing garage in Al Quoz, Dubai.",
+    language: "HTML",
+    url: "https://primecrest.vercel.app/",
+  },
+  {
+    title: "Open",
+    repo: "Open",
+    description: "An open repository — in its earliest stage.",
+    language: "—",
+    url: "https://github.com/Haseebriasat7767/Open",
+  },
+  {
+    title: "Localproof",
+    repo: "Localproof",
+    description: "An empty repository — project not started.",
+    language: "—",
+    url: "https://github.com/Haseebriasat7767/Localproof",
+  },
+  {
+    title: "Localproof 1",
+    repo: "Localproof1",
+    description: "An early-stage repository — setup only.",
+    language: "—",
+    url: "https://github.com/Haseebriasat7767/Localproof1",
+  },
+  {
+    title: "Haseeb",
+    repo: "Haseeb-",
+    description: "A personal repository — used for fun.",
+    language: "—",
+    url: "https://github.com/Haseebriasat7767/Haseeb-",
   },
 ];
 
@@ -275,6 +449,17 @@ function ProjectVisual({ visual }: { visual: Project["visual"] }) {
       </div>
     );
   }
+  if (visual === "comply") {
+    return (
+      <div className="project-visual visual-comply">
+        <div className="comply-glow" />
+        <div className="comply-top"><span>COMPLYLENS / AI</span><span>DEMO: LIVE</span></div>
+        <div className="comply-score"><small>SOC 2 READINESS</small><strong>77%</strong><span>ISO 27001 · 61%</span></div>
+        <div className="comply-rows"><span><i>✓</i> Evidence mapped</span><span><i>✓</i> Report ready</span><span><i>✓</i> 25 questions</span></div>
+        <div className="comply-foot">Readiness,<br /><em>measured.</em></div>
+      </div>
+    );
+  }
   return (
     <div className="project-visual visual-vertex">
       <div className="vertex-glow" />
@@ -405,9 +590,22 @@ export default function App() {
         </section>
 
         <section className="work section-pad" id="work">
-          <div className="section-head"><div className="section-label"><span>02</span><i /> Selected work</div><p>A few things I’ve helped bring to life.<br />More stories coming soon.</p></div>
-          <div className="projects-grid"><Reveal><ProjectCard project={PROJECTS[0]} onOpen={setActiveProject} /></Reveal><Reveal className="reveal-delay"><ProjectCard project={PROJECTS[1]} onOpen={setActiveProject} /></Reveal><Reveal className="reveal-delay-2"><ProjectCard project={PROJECTS[2]} onOpen={setActiveProject} /></Reveal></div>
-          <div className="work-footer"><span>03 / 03 projects shown</span><a href="#contact" className="outline-link">Have a project in mind? <Icon name="arrow" size={16} /></a></div>
+          <div className="section-head"><div className="section-label"><span>02</span><i /> Selected work</div><p>A few things I’ve helped bring to life.<br />The full archive is below.</p></div>
+          <div className="projects-grid">{PROJECTS.map((project, index) => <Reveal key={project.title} className={index === 1 ? "reveal-delay" : index === 2 ? "reveal-delay-2" : ""}><ProjectCard project={project} onOpen={setActiveProject} /></Reveal>)}</div>
+          <div className="more-work">
+            <div className="more-work-head"><span>More projects</span><p>Everything else I’ve shipped — 3D sites, SaaS tools, AI experiments and client websites, all in the open.</p></div>
+            <div className="more-grid">
+              {MORE_PROJECTS.map((project) => (
+                <a key={project.repo} className="more-card" href={project.url} target="_blank" rel="noreferrer">
+                  <div className="more-card-top"><span>{project.language}</span><span>{project.url.includes("github.com") ? "GitHub ↗" : "Live site ↗"}</span></div>
+                  <h3>{project.title}</h3>
+                  <p>{project.description}</p>
+                  <span className="more-card-repo">{project.repo}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+          <div className="work-footer"><span>04 featured · 22 more below</span><a href="#contact" className="outline-link">Have a project in mind? <Icon name="arrow" size={16} /></a></div>
         </section>
 
         <section className="services section-pad" id="services">

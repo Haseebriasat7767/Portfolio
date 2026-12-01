@@ -23,6 +23,17 @@ npm run lint
 npm run build
 ```
 
+## Projects on this site
+
+Featured work (in `src/App.tsx`, rendered in the Selected work section):
+
+- **Aurelia Ridge** — real-time 3D property experience (walkable coastal residence + 20-storey oceanfront tower), Next.js / Three.js / React Three Fiber — https://www.aureliaridge.site/ — case study at `/work/aurelia-ridge/`
+- **ComplyLens AI** — SOC 2 / ISO 27001 compliance-readiness software, React / TypeScript / Supabase — https://complense.vercel.app/
+- **Kinetic Commerce** — e-commerce storefront system — case study at `/work/kinetic-commerce/`
+- **Vertex OS** — SaaS product marketing site — case study at `/work/vertex-os/`
+
+Every other shipped project appears in the "More projects" archive on the same page (`MORE_PROJECTS` in `src/App.tsx`, same list in `src/components/Work.tsx`): Aurelia House, 3D Car Website, AURELIS Watch Customizer, Aurelia Tower, VÉLORA Dubai, Luxury Lead Machine, FinAgent AI, Haseeb AI, Mindeay, ClipGenius AI, LocalProof, PulseTeam (x2 repos), FinEdge, finhub, 3CAT Beverage, Car Garage Auto Service, Primecrest Garage, Open, Localproof, Localproof 1, Haseeb. Each entry links to its live site where one exists, otherwise to its public GitHub repository. The two private codebases (Aurelia, ComplyLens) are linked to their live sites only — never to their repos. No prices or revenue figures appear anywhere on the site.
+
 ## SEO routes
 
 - `/services/3d-website-development/`
